@@ -118,7 +118,9 @@ credentials.*
 *.bak
 *.old
 
-# Plan files (internal documentation)
+# Internal documentation (not for public repo)
 *.plan.md
 .cursor/
+BEFORE_COMMIT.md
+ARCHITECTURE.md
 

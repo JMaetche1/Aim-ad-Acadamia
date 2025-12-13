@@ -1,4 +1,4 @@
-# 🚀 Quick Start Guide - AiM ad Acadamia
+# 🚀 Quick Start Guide - Aimed Academia
 
 Get up and running in 5 minutes!
 

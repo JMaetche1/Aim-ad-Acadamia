@@ -48,7 +48,11 @@ export default function ProjectPage() {
     if (!projectId) return;
     
     try {
-      const chat = await createChat(projectId, 'New Chat', 'gpt-4');
+      // Get default model from settings
+      const settings = await api.getSettings();
+      const model = settings?.default_model || 'claude-3-5-sonnet-20241022';
+      
+      const chat = await createChat(projectId, 'New Chat', model);
       navigate(`/chat/${chat.id}`);
     } catch (error) {
       toast.error('Failed to create chat');

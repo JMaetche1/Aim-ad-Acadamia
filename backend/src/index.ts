@@ -1,9 +1,14 @@
+// IMPORTANT: Load environment variables FIRST before any other imports
+import dotenv from 'dotenv';
+import path from 'path';
+
+// Explicitly load .env from backend directory
+dotenv.config({ path: path.resolve(__dirname, '../.env') });
+
 import express from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
 import compression from 'compression';
-import dotenv from 'dotenv';
-import path from 'path';
 import { setupDatabase } from './database/setup';
 import { errorHandler } from './middleware/errorHandler';
 import { rateLimiter } from './middleware/rateLimiter';
@@ -18,8 +23,6 @@ import searchRoutes from './routes/search';
 import usageRoutes from './routes/usage';
 import settingsRoutes from './routes/settings';
 import studyToolsRoutes from './routes/studyTools';
-
-dotenv.config();
 
 const app = express();
 const PORT = process.env.PORT || 3001;

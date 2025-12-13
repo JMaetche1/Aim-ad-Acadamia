@@ -19,7 +19,7 @@ export default function Dashboard() {
       <div className="flex items-center justify-between mb-8">
         <div>
           <h1 className="text-3xl font-bold mb-2 bg-gradient-to-r from-primary to-purple-600 bg-clip-text text-transparent">
-            Welcome to AiM ad Acadamia
+            Welcome to Aimed Academia
           </h1>
           <p className="text-muted-foreground">
             Your AI-powered academic companion • Manage courses, chat with AI, and master your studies

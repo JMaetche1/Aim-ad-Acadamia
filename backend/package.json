@@ -1,7 +1,7 @@
 {
-  "name": "aim-ad-acadamia-backend",
+  "name": "aimed-academia-backend",
   "version": "1.0.0",
-  "description": "Backend for University AI Chatbot",
+  "description": "Backend for Aimed Academia - University AI Study Assistant",
   "main": "dist/index.js",
   "scripts": {
     "dev": "tsx watch src/index.ts",

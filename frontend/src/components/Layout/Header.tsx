@@ -22,7 +22,7 @@ export default function Header() {
           <span className="text-primary-foreground font-bold text-lg">A</span>
         </div>
         <h1 className="text-lg font-semibold hidden sm:block bg-gradient-to-r from-primary to-purple-600 bg-clip-text text-transparent">
-          AiM ad Acadamia
+          Aimed Academia
         </h1>
       </Link>
 

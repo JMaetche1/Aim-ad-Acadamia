@@ -6,10 +6,15 @@ import crypto from 'crypto';
 
 const router = Router();
 
-const ENCRYPTION_KEY = process.env.ENCRYPTION_KEY || 'default-key-change-in-production-32b';
+// Lazy-load encryption key when needed (not at module import time)
+function getEncryptionKey(): string {
+  return process.env.ENCRYPTION_KEY || 'default-key-change-in-production-32b';
+}
+
 const IV_LENGTH = 16;
 
 function encrypt(text: string): string {
+  const ENCRYPTION_KEY = getEncryptionKey();
   const iv = crypto.randomBytes(IV_LENGTH);
   const cipher = crypto.createCipheriv('aes-256-cbc', Buffer.from(ENCRYPTION_KEY.padEnd(32, '0').slice(0, 32)), iv);
   let encrypted = cipher.update(text);
@@ -18,6 +23,7 @@ function encrypt(text: string): string {
 }
 
 function decrypt(text: string): string {
+  const ENCRYPTION_KEY = getEncryptionKey();
   const parts = text.split(':');
   const iv = Buffer.from(parts.shift()!, 'hex');
   const encryptedText = Buffer.from(parts.join(':'), 'hex');

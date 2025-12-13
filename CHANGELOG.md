@@ -1,4 +1,4 @@
-# Changelog - AiM ad Acadamia
+# Changelog - Aimed Academia
 
 All notable changes and updates to this project.
 

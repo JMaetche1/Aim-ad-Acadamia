@@ -1,6 +1,6 @@
-# Contributing to AiM ad Acadamia
+# Contributing to Aimed Academia
 
-Thank you for your interest in improving AiM ad Acadamia! This guide will help you understand the codebase and make contributions.
+Thank you for your interest in improving Aimed Academia! This guide will help you understand the codebase and make contributions.
 
 ## 🏗️ Code Structure
 

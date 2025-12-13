@@ -1,7 +1,7 @@
 {
-  "name": "aim-ad-acadamia",
+  "name": "aimed-academia",
   "version": "1.0.0",
-  "description": "AiM ad Acadamia - AI-powered study assistant for university courses (A palindrome of AI + Academia)",
+  "description": "Aimed Academia - AI-powered study assistant for university courses",
   "scripts": {
     "install:all": "cd backend && npm install && cd ../frontend && npm install",
     "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",

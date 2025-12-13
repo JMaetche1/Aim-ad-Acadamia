@@ -67,7 +67,11 @@ export default function TopicsManager({ projectId }: TopicsManagerProps) {
 
   const handleTopicChat = async (topic: Topic) => {
     try {
-      const chat = await createChat(projectId, `Chat: ${topic.name}`, 'gpt-4', topic.id);
+      // Get default model from settings
+      const settings = await api.getSettings();
+      const model = settings?.default_model || 'claude-3-5-sonnet-20241022';
+      
+      const chat = await createChat(projectId, `Chat: ${topic.name}`, model, topic.id);
       navigate(`/chat/${chat.id}`);
     } catch (error) {
       toast.error('Failed to create chat');

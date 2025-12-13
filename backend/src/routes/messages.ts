@@ -53,7 +53,10 @@ router.post('/', async (req: Request, res: Response) => {
     
     // Get relevant context from course materials
     console.log(`🔍 Getting context for project ${project_id}, query: "${content.substring(0, 100)}..."`);
-    let contextSources = await getRelevantContext(project_id, content);
+    
+    // Check if this is a topic-specific chat
+    const topicId = (chat as any).topic_id;
+    let contextSources = await getRelevantContext(project_id, content, 5, topicId);
     console.log(`📚 Retrieved ${contextSources.length} context sources`);
     
     if (contextSources.length === 0) {

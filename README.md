@@ -1,6 +1,6 @@
-# AiM ad Acadamia
+# Aimed Academia
 
-> *A perfect palindrome for the perfect AI academic assistant*
+> *AI-powered academic assistance, aimed at your success*
 
 A comprehensive AI-powered study assistant for university courses with support for multiple cutting-edge AI models, intelligent context management, and robust study tools.
 
@@ -198,7 +198,7 @@ Both backend (port 3001) and frontend (port 5173) will start automatically and t
 ## 📂 Project Structure
 
 ```
-aim-ad-acadamia/
+aimed-academia/
 ├── backend/
 │   ├── src/
 │   │   ├── routes/           # API endpoints (projects, chats, messages, files, etc.)
